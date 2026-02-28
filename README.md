@@ -1,16 +1,27 @@
-## Hi there 👋
+# Grabiela Vrapi  
+### Frontend Developer | Angular | Scalable SaaS Platforms
 
-<!--
-**Grabielavrapi/Grabielavrapi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer specialized in Angular and scalable SaaS platforms, with experience building complex business dashboards and modular UI systems. My work focuses on performance optimization, clean architecture, and translating business requirements into maintainable frontend solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technical Skills
+
+- **Frontend:** Angular, TypeScript, HTML5, CSS3, Responsive Design  
+- **Architecture:** Modular component design, scalable UI systems  
+- **Tools:** Git, GitHub, Figma, Jira, Agile/Scrum  
+- **Other:** SEO optimization, performance monitoring, REST API integration  
+
+---
+
+## 🎯 Professional Focus
+
+Passionate about building scalable and high-quality web applications, collaborating in cross-functional teams, and continuously improving system architecture and frontend performance.
+
+---
+
+## 📫 Contact
+
+- 📧 **Email:** grabielavrapi@gmail.com  
+- 🌐 **Website:** [grabiela.dev](https://grabiela.dev)  
+- 💼 **LinkedIn:** [linkedin.com/in/grabiela-vrapi-8159151a6](https://www.linkedin.com/in/grabiela-vrapi-8159151a6/)  
